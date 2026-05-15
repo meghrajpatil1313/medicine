@@ -1,0 +1,268 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f9ff;
+}
+
+/* HEADER */
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:#0b4f6c;
+  color:white;
+  position:sticky;
+  top:0;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo i{
+  font-size:30px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:#ffd166;
+}
+
+/* HERO */
+
+.hero{
+  height:90vh;
+  background:linear-gradient(rgba(0,0,0,0.5),
+  rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1588776814546-ec7e5c1cfd44?q=80&w=1200&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+
+.hero-content h1{
+  font-size:60px;
+}
+
+.hero-content p{
+  margin:20px 0;
+  font-size:20px;
+}
+
+.hero button{
+  padding:15px 30px;
+  border:none;
+  background:#ffd166;
+  color:black;
+  font-size:18px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+/* FEATURES */
+
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  padding:60px 8%;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card i{
+  font-size:50px;
+  color:#0b4f6c;
+  margin-bottom:20px;
+}
+
+.card input{
+  width:100%;
+  padding:12px;
+  margin:15px 0;
+}
+
+.card button{
+  padding:12px 20px;
+  border:none;
+  background:#0b4f6c;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* SHOP */
+
+.shop{
+  padding:60px 8%;
+  text-align:center;
+}
+
+.shop h2{
+  margin-bottom:40px;
+}
+
+.medicine-container{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.medicine-card{
+  width:300px;
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.medicine-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.medicine-card h3,
+.medicine-card p{
+  margin:15px;
+}
+
+.medicine-card button{
+  margin-bottom:20px;
+  padding:10px 20px;
+  background:#0b4f6c;
+  color:white;
+  border:none;
+  border-radius:8px;
+}
+
+/* TRACK */
+
+.track{
+  padding:60px 8%;
+  text-align:center;
+}
+
+.delivery-box{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  max-width:500px;
+  margin:auto;
+}
+
+.delivery-box img{
+  width:120px;
+  border-radius:50%;
+  margin:20px 0;
+}
+
+.progress{
+  width:100%;
+  background:#ddd;
+  height:20px;
+  border-radius:10px;
+  margin-top:20px;
+}
+
+.progress-bar{
+  width:75%;
+  height:100%;
+  background:green;
+  border-radius:10px;
+}
+
+/* PAYMENT */
+
+.payment{
+  padding:60px 8%;
+  text-align:center;
+}
+
+.payment-methods{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.pay-card{
+  background:#0b4f6c;
+  color:white;
+  padding:20px 40px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+/* LOGIN */
+
+.login-section{
+  padding:60px 8%;
+  display:flex;
+  justify-content:center;
+}
+
+.login-box{
+  background:white;
+  padding:40px;
+  border-radius:15px;
+  width:350px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.login-box input{
+  width:100%;
+  padding:12px;
+  margin:15px 0;
+}
+
+.login-box button{
+  width:100%;
+  padding:12px;
+  border:none;
+  background:#0b4f6c;
+  color:white;
+  border-radius:8px;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+.logout{
+  background:red !important;
+}
+
+/* FOOTER */
+
+footer{
+  background:#0b4f6c;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
